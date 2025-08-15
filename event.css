@@ -1,0 +1,549 @@
+* {
+    margin: 0; /* Changed opx to 0 */
+    font-family: serif;
+    padding: 0;
+    box-sizing: border-box; /* Added for better box model handling */
+}
+
+.header {
+    background-color: white;
+    display: flex;
+    color: black;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.header1 {
+    display: flex;
+    color: white;
+    padding: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Allow items to wrap */
+}
+#head-nm {
+    padding: 10px;
+    font-size: 50px;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    padding-left: 500px;
+    flex-wrap: wrap; /* Allow links to wrap */
+    justify-content: flex-end; /* Align links to the right */
+}
+
+#link:hover {
+    color: black;
+}
+#hd-im{
+    width: 100px;
+}
+#link {
+    font-size: 20px;
+    text-decoration: none;
+    display: inline;
+    margin-top: 15px;
+    margin-left: 30px;
+    color: white;
+    font-family: "Noto Serif", serif;
+    font-weight: 500;
+}
+
+
+#hero {
+    margin: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: fit-content;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFi2NKb-CwIR5fbnLWeMNfp3Cb4F65CF0aWg&s");
+}
+
+.hero-1 {
+    font-family: serif;
+    margin-top: 0;
+    margin-left: 80px;
+    color: white;
+    padding-bottom: 50px; /* Added padding for better spacing */
+}
+
+#h-1 {
+    margin-top: 0;
+    font-size: 30px;
+}
+
+#h-2 {
+    margin-top: 0;
+    font-size: 70px;
+}
+
+#hero-btn {
+    font-size: 20px;
+    border-radius: 80px;
+    margin-top: 40px;
+    width: 200px;
+    color: white;
+    padding: 10px;
+    background-color: blue;
+}
+
+#hero-btn:hover {
+    font-size: 20px;
+    border-radius: 80px;
+    margin-top: 40px;
+    width: 200px;
+    color: rgb(31, 29, 29);
+    padding: 10px;
+    background-color: rgb(157, 157, 226);
+}
+
+#exp {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    flex-wrap: wrap; /* Allow items to wrap */
+    text-align: center; /* Center text within each item */
+}
+
+.yrs {
+    margin: 20px; /* Add margin for spacing between items */
+}
+
+#yrs-h1 {
+    font-size: 20px;
+    align-self: center;
+}
+
+#yrs-h {
+    font-size: 60px;
+    padding-left: 0; /* Remove padding-left for centering */
+}
+
+#vid {
+    margin-left: 0; /* Remove fixed margin */
+    width: 100%; /* Make video responsive */
+    height: auto; /* Maintain aspect ratio */
+    display: block; /* Remove extra space below iframe */
+    max-width: 877px; /* Limit max width */
+    margin: 0 auto; /* Center the video */
+}
+
+#Gallery-h {
+    margin-top: 80px;
+}
+
+.gh-part {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; /* Allow items to wrap */
+}
+
+.Gallery-h {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    flex-wrap: wrap; /* Allow images to wrap */
+}
+
+#g-g {
+    font-size: 50px;
+    margin-left: 70px;
+}
+
+#imge {
+    border-radius: 20px;
+    width: 280px;
+    height: 250px;
+    margin: 10px; /* Add margin for spacing between images */
+}
+.info{
+    width: 500px;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 8px 16px 0 rgb(190, 178, 178);
+    margin: 20px; /* Add margin for spacing */
+}
+.info:hover{
+    width: 500px;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 8px 16px 0 rgb(190, 178, 178);
+}
+#g-btn{
+    padding: 15px;
+    width: 150px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    margin-top: 80px;
+    border-radius: 20px;
+}
+#Servs{
+    margin-top: 30px;
+    padding: 80px;
+}
+#s-h{
+    margin-left: 40%;
+    font-size: 25px;
+    text-align: center; /* Center text */
+    margin-left: 0; /* Remove fixed margin */
+}
+#s-h1{
+    margin-left: 34%;
+    text-align: center; /* Center text */
+    margin-left: 0; /* Remove fixed margin */
+}
+#s-p{
+    font-size: 25px;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-align: center; /* Center text */
+}
+.ser2{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; /* Allow images to wrap */
+}
+#ig-ser{
+    border-radius: 20px;
+    width: 280px;
+    height: 250px;
+    margin-top: 80px;
+    margin: 20px; /* Add margin for spacing */
+}
+#footer{
+    display: flex;
+    padding: 80px;
+    background-color: rgb(235, 231, 231);
+    color: rgb(189, 73, 73);
+    flex-wrap: wrap; /* Allow footer sections to wrap */
+    justify-content: space-around; /* Distribute items evenly */
+}
+.f1 {
+    margin: 20px; /* Add margin for spacing */
+}
+.f2{
+    margin-left:0; /* Remove fixed margin */
+    align-items: center;
+    margin: 20px; /* Add margin for spacing */
+    text-align: center; /* Center text */
+}
+#f2-h{
+    margin-bottom: 30px;
+}
+.f3{
+    margin-left: 0; /* Remove fixed margin */
+    margin: 20px; /* Add margin for spacing */
+    text-align: center; /* Center text */
+}
+.f4{
+    margin-left: 0; /* Remove fixed margin */
+    margin: 20px; /* Add margin for spacing */
+    text-align: center; /* Center text */
+}
+
+/* Media Queries for Responsiveness */
+
+/* Large devices (desktops, 992px and up) */
+@media (max-width: 1200px) {
+    .links {
+        padding-left: 200px;
+    }
+    #vid {
+        width: 90%;
+    }
+    .info {
+        width: 400px;
+    }
+    #imge {
+        width: 250px;
+        height: 220px;
+    }
+    #ig-ser {
+        width: 250px;
+        height: 220px;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (max-width: 992px) {
+    #head-nm {
+        font-size: 40px;
+    }
+    .links {
+        padding-left: 50px;
+        justify-content: center;
+        width: 100%;
+        margin-top: 20px;
+    }
+    #link {
+        margin: 10px 15px;
+    }
+    .hero-1 {
+        margin-left: 40px;
+    }
+    #h-2 {
+        font-size: 50px;
+    }
+    #exp {
+        flex-direction: column;
+        align-items: center;
+    }
+    .yrs {
+        margin: 15px 0;
+    }
+    #vid {
+        width: 95%;
+        height: 350px;
+    }
+    .gh-part {
+        flex-direction: column;
+        align-items: center;
+    }
+    .Gallery-h {
+        flex-direction: column;
+        align-items: center;
+    }
+    #g-g {
+        margin-left: 0;
+        text-align: center;
+    }
+    .info {
+        width: 90%;
+        margin: 30px 0;
+    }
+    #Servs {
+        padding: 40px;
+    }
+    #s-p {
+        font-size: 20px;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .ser2 {
+        flex-direction: column;
+        align-items: center;
+    }
+    #ig-ser {
+        width: 90%;
+        height: auto;
+        margin: 15px 0;
+    }
+    #footer {
+        padding: 40px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .f1, .f2, .f3, .f4 {
+        margin: 20px 0;
+    }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (max-width: 768px) {
+    #head-nm {
+        font-size: 35px;
+    }
+    .links {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+    }
+    #link {
+        margin: 8px 0;
+    }
+    .hero-1 {
+        margin-left: 20px;
+        text-align: center;
+    }
+    #h-1 {
+        font-size: 25px;
+    }
+    #h-2 {
+        font-size: 40px;
+    }
+    #hero-btn {
+        width: 180px;
+        font-size: 18px;
+    }
+    #exp {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    #yrs-h {
+        font-size: 50px;
+    }
+    #yrs-h1 {
+        font-size: 18px;
+    }
+    #vid {
+        height: 250px;
+    }
+    #Gallery-h {
+        margin-top: 40px;
+    }
+    #g-g {
+        font-size: 40px;
+    }
+    #imge {
+        width: 90%;
+        height: auto;
+    }
+    .info {
+        padding: 20px;
+    }
+    #g-btn {
+        width: 120px;
+        font-size: 18px;
+        margin-top: 40px;
+    }
+    #Servs {
+        padding: 20px;
+    }
+    #s-h, #s-h1 {
+        font-size: 20px;
+    }
+    #s-p {
+        font-size: 16px;
+    }
+    #ig-ser {
+        width: 90%;
+        height: auto;
+        margin-top: 40px;
+    }
+    #footer {
+        padding: 20px;
+    }
+    #f2-h {
+        font-size: 22px;
+    }
+    .f2 p, .f3 p, .f4 p {
+        font-size: 14px;
+    }
+}
+
+/* Hamburger Menu Styles */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* Responsive Menu */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    .links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100px;
+        left: 0;
+        right: 0;
+        background-color: rgba(0, 0, 0, 0.9);
+        z-index: 1000;
+        padding: 20px 0;
+    }
+    .links.active {
+        display: flex;
+    }
+    .nav-item {
+        margin: 10px 0;
+    }
+    .nav-link {
+        font-size: 18px;
+        padding: 10px;
+    }
+}
+
+/* Extra small devices (phones, 576px and below) */
+@media (max-width: 576px) {
+    #head-nm {
+        font-size: 30px;
+    }
+    .header1 {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+    .links {
+        margin-top: 10px;
+    }
+    #link {
+        font-size: 16px;
+        margin: 5px 0;
+    }
+    .hero-1 {
+        margin-left: 10px;
+        padding-bottom: 30px;
+    }
+    #h-1 {
+        font-size: 20px;
+    }
+    #h-2 {
+        font-size: 30px;
+    }
+    #hero-btn {
+        width: 150px;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+    #exp {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    #yrs-h {
+        font-size: 40px;
+    }
+    #yrs-h1 {
+        font-size: 16px;
+    }
+    #vid {
+        height: 200px;
+    }
+    #Gallery-h {
+        margin-top: 20px;
+    }
+    #g-g {
+        font-size: 35px;
+    }
+    .info {
+        width: 95%;
+        padding: 15px;
+    }
+    #g-btn {
+        width: 100px;
+        font-size: 16px;
+        margin-top: 30px;
+    }
+    #Servs {
+        padding: 10px;
+    }
+    #s-h, #s-h1 {
+        font-size: 18px;
+    }
+    #s-p {
+        font-size: 14px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    #ig-ser {
+        margin-top: 20px;
+    }
+    #footer {
+        padding: 10px;
+    }
+    #f2-h {
+        font-size: 20px;
+    }
+    .f2 p, .f3 p, .f4 p {
+        font-size: 12px;
+    }
+}
